@@ -1,10 +1,12 @@
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     font-family: Arial, Helvetica, sans-serif;
@@ -13,7 +15,6 @@ body {
     line-height: 1.6;
     text-align: center;
 }
-
 
 header {
     background: linear-gradient(135deg, #0a3d62, #1e90ff);
@@ -25,7 +26,6 @@ header {
 header h1 {
     margin-bottom: 10px;
 }
-
 
 nav a {
     color: white;
@@ -39,7 +39,6 @@ nav a:hover {
     color: #ffd32a;
 }
 
-
 section {
     padding: 40px 20px;
     max-width: 900px;
@@ -47,15 +46,17 @@ section {
     background: white;
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
 }
 
+section:hover {
+    transform: scale(1.01);
+}
 
 h2 {
     margin-bottom: 15px;
     color: #0a3d62;
 }
-
-
 
 ul {
     margin: 15px 0;
@@ -66,7 +67,6 @@ ul li {
     margin-bottom: 10px;
 }
 
-
 a {
     color: #1e90ff;
 }
@@ -75,15 +75,14 @@ a:hover {
     text-decoration: underline;
 }
 
-
-imagenes{
-    
+/* ✔ CORREGIDO: clase correcta con punto */
+.imagenes {
     display: block;
     margin: 20px auto;
-   
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
 }
-
-
 
 footer {
     text-align: center;
@@ -92,4 +91,3 @@ footer {
     color: white;
     margin-top: 20px;
 }
-
